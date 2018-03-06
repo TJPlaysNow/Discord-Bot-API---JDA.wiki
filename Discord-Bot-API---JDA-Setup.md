@@ -25,7 +25,7 @@ The Code:
 ```JAVA
 public class PluginMain extends JavaPlugin {
 	
-	Bot bot;
+	private Bot bot;
 	
 	@Override
 	public void onEnable() {
@@ -46,7 +46,7 @@ The Code:
 ```JAVA
 public class Main {
 	
-	Bot bot;
+	private static Bot bot;
 	
 	public static void main(String[] args) {
 		bot = new Bot("[TOKEN]", "[PREFIX]");
