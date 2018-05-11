@@ -1,5 +1,5 @@
 # Setup
-* [Home](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki)
+* [Getting Started](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki)
 * [Creating the Bot](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki/Creating-the-Bot)
 # Commands
 * [Bot Commands](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki/Commands)
