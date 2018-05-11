@@ -10,7 +10,6 @@ Now you will have already decided whether this bot is going to run alongside Min
 
 To start out, you will need to make your main plugin class. Now add a Bot variable and onEnable we will register the bot.
 
-The Code:
 ```JAVA
 public class PluginMain extends JavaPlugin {
 	
@@ -33,7 +32,6 @@ That is the bot created!
 
 To start out, you will need to make your main class. Now add a Bot variable and in the main method we will register the bot.
 
-The Code:
 ```JAVA
 public class Main {
 	
