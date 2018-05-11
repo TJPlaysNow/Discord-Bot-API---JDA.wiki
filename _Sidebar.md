@@ -8,3 +8,4 @@
   * [Extra Console Commands](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki/Extra-Commands)
 # Extra Features
 * [Bad Words](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki/Bad-Words)
+* [Scheduling Tasks](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki/Scheduling-Tasks)
