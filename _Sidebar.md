@@ -1,4 +1,8 @@
+# Setup
 * [Home](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki)
 * [Creating the Bot](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki/Creating-the-Bot)
-* [Commands](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki/Commands)
-  * [Extra Commands](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki/Commands)
+# Commands
+* [Bot Commands](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki/Commands)
+  * [Extra Commands](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki/Extra-Commands)
+* [Console Commands](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki/Commands)
+  * [Extra Console Commands](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki/Extra-Commands)
