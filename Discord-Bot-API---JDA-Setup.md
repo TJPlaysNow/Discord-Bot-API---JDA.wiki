@@ -30,6 +30,8 @@ public class PluginMain extends JavaPlugin {
 	@Override
 	public void onEnable() {
 		bot = new Bot("[TOKEN]", "[PREFIX]");
+		bot.setBotThread(new ThreadHandle());
+		bot.setConsoleCommandManager(new CommandConsoleManager());
 	}
 }
 ```
