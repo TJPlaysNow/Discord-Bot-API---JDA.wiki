@@ -9,3 +9,4 @@
 # Extra Features
 * [Bad Words](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki/Bad-Words)
 * [Scheduling Tasks](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki/Scheduling-Tasks)
+* [Load Action](https://github.com/TJPlaysNow/Discord-Bot-API---JDA/wiki/Load-Action)
