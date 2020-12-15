@@ -15,7 +15,8 @@ You can easily change the way bad word handling is done by calling `Bot#setBadWo
 ```JAVA
 bot.setBadWordRun((event) -> {
 	event.getMessage().delete().complete();
-	Message message = event.getChannel().sendMessage("Watch your language " + event.getAuthor().getAsMention() + "!!").complete();
-	bot.addAction(() -> message.delete().queue(), 5);
+	Message message = event.getChannel().sendMessage("Watch your language " + event.getAuthor().getAsMention() + "!!").queue((message) -> {
+		bot.addAction(() -> message.delete().queue(), 5);
+	});
 });
 ```
